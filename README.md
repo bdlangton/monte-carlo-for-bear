@@ -2,8 +2,9 @@
 
 Run simulations to calculate your odds of getting into the lottery. See my
 [Hardrock](https://github.com/bdlangton/monte-carlo-for-hardrock),
-[Western States](https://github.com/bdlangton/monte-carlo-for-western-states) and
-[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) simulations.
+[Western States](https://github.com/bdlangton/monte-carlo-for-western-states),
+[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) and
+[Crazy Mtn](https://github.com/bdlangton/monte-carlo-for-crazy-mtn) simulations.
 
 Note that there could be differences between these results and what Bear
 publishes. It depends on how many simulation runs you do, but also it
@@ -24,7 +25,7 @@ To skip the prompts you can provide some or all of the parameters: year,
 simulations, and waitlist (y/n).
 
 ```ruby
-ruby main.rb 2026 1000 y
+ruby main.rb 2027 1000 y
 ```
 
 You could also start up `irb` and run it that way:
